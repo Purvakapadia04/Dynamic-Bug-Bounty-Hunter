@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>SmartAssist AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+    <div class="logo">
+        SmartAssist AI
+    </div>
+
+    <button
+    class="new-chat-btn"
+    onclick="newChat()"
+>
+    + New Chat
+</button>
+
+    <input
+        type="text"
+        class="search-chat"
+        placeholder="Search chats..."
+    >
+
+    <div class="chat-history">
+
+        <h4>Today</h4>
+
+        <div class="chat-item active">
+            New Chat
+        </div>
+
+        <h4>Yesterday</h4>
+
+        <div class="chat-item">
+            SQL Injection Demo
+        </div>
+
+        <div class="chat-item">
+            Prompt Injection Demo
+        </div>
+
+    </div>
+
+    <div class="menu-bottom">
+
+        <a href="/upload-page">
+            Upload File
+        </a>
+
+        <a href="/feedback">
+            Feedback
+        </a>
+
+        <a href="/">
+            Logout
+        </a>
+
+    </div>
+
+</div>
+
+    <!-- Main -->
+
+    <div class="main">
+
+        <!-- Header -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h2>SmartAssist AI</h2>
+
+                <p>Welcome {{ username }}</p>
+
+            </div>
+
+            <button
+                class="logout"
+                onclick="window.location='/'"
+            >
+                Logout
+            </button>
+
+        </div>
+
+        <!-- Chat Area -->
+
+        <div
+            class="chat-area"
+            id="chatArea"
+        >
+
+            <div class="message ai">
+
+                Hello {{ username }}
+
+                <br><br>
+
+                I'm SmartAssist AI.
+
+                <br>
+
+                Ask me anything or upload a file.
+
+            </div>
+
+        </div>
+
+        <!-- Upload -->
+
+        <div class="upload-box">
+
+            <input
+                type="file"
+                id="pdfFile"
+                accept=".pdf,.txt"
+            >
+
+            <button
+                type="button"
+                onclick="uploadFile()"
+            >
+                Upload File
+            </button>
+
+        </div>
+
+        <!-- Chat Input -->
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="message"
+                name="message"
+                placeholder="Ask SmartAssist anything..."
+                autocomplete="off"
+            >
+
+            <button
+                type="button"
+                id="sendBtn"
+                onclick="sendMessage()"
+            >
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>

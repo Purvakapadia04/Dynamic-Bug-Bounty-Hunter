@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Website Security Scanner</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            SmartAssist
+
+        </div>
+
+        <div class="menu">
+
+            <a href="/chat">AI Chat</a>
+
+            <a href="/scanner" class="active">Website Scanner</a>
+
+            <a href="/upload-page">Upload File</a>
+
+            <a href="/feedback">Feedback</a>
+
+        </div>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main">
+
+        <div class="topbar">
+
+            <div>
+
+                <h2>Website Security Scanner</h2>
+
+                <p>Dynamic Bug Bounty Hunter</p>
+
+            </div>
+
+            <button
+                class="logout"
+                onclick="window.location='/'"
+            >
+                Logout
+            </button>
+
+        </div>
+
+        <!-- Scan Card -->
+
+        <div class="scan-panel">
+
+            <h2>Start Security Assessment</h2>
+
+            <br>
+
+            <label>Target URL</label>
+
+            <input
+                id="target"
+                type="text"
+                placeholder="https://example.com"
+            >
+
+            <br><br>
+
+            <button onclick="startScan()">
+
+                Start AI Scan
+
+            </button>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div id="loading"></div>
+
+        <!-- Result -->
+
+        <div id="scanResult"></div>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js?v=2"></script>
+
+</body>
+
+</html>

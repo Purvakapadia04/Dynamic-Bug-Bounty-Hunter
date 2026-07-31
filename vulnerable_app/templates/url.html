@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>URL Preview</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+
+<h2>SmartAssist</h2>
+
+<ul>
+
+<li onclick="location.href='/chat'">💬 AI Chat</li>
+
+<li onclick="location.href='/upload-page'">📄 File Upload</li>
+
+<li>🌐 URL Preview</li>
+
+<li onclick="location.href='/feedback'">📝 Feedback</li>
+
+<li onclick="location.href='/'">🚪 Logout</li>
+
+</ul>
+
+</aside>
+
+<main class="chat-area">
+
+<div class="chat-header">
+
+URL Preview
+
+</div>
+
+<div style="padding:40px;">
+
+<form action="/fetch">
+
+<input
+type="text"
+name="url"
+placeholder="https://example.com"
+style="width:100%;padding:15px;"
+>
+
+<br><br>
+
+<button>
+
+Preview
+
+</button>
+
+</form>
+
+</div>
+
+</main>
+
+</div>
+
+</body>
+
+</html>
